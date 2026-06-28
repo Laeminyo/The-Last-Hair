@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": "4fa3943d-d118-4022-bb59-e53a2c2092bf",
+      "username": "Laeminyo",
+      "email": "egorxerimyan88@gmail.com",
+      "password": "$2b$10$pwR7oZxl8KxOo9XT85jFiupt0Jb/ozHrhENRZbBN2ouDJY9PXHLh.",
+      "achievements": [],
+      "saves": {
+        "currentCard": "arc_2_complete",
+        "chapter": "Bearhand",
+        "arcCompleted": true,
+        "ending": "eve_joined",
+        "stats": {
+          "loyalty": "Medium",
+          "fear": "Medium",
+          "power": "Low",
+          "gold": 750,
+          "samTrust": 1,
+          "eveTrust": 3
+        },
+        "choices": {
+          "mayorKilled": true,
+          "samJoined": false,
+          "evidenceFound": true,
+          "identityAdmittedSmallwave": true,
+          "receivedBlueCloak": true,
+          "merchantSaved": false,
+          "ragonKilled": false,
+          "eveJoined": true,
+          "eveDied": false
+        },
+        "completedCards": [
+          "bearhand_001",
+          "bearhand_002",
+          "bearhand_003",
+          "bearhand_004",
+          "bearhand_005",
+          "bearhand_006_silent",
+          "bearhand_007",
+          "bearhand_008_hide",
+          "bearhand_009",
+          "bearhand_010",
+          "bearhand_011",
+          "bearhand_012_evidence",
+          "bearhand_013",
+          "bearhand_015_blood",
+          "bearhand_017_alone",
+          "smallwave_003_arrival_alone",
+          "smallwave_004_old_man_alone",
+          "smallwave_005_clothes_alone",
+          "smallwave_006_clothing_shop_alone",
+          "smallwave_007_sword_missing",
+          "smallwave_008_chase",
+          "smallwave_009_catch_eve",
+          "smallwave_010_ragon_threat",
+          "smallwave_011_house_confrontation",
+          "smallwave_012_eves_story",
+          "smallwave_013_offer_necklace",
+          "smallwave_014_pawnshop",
+          "smallwave_015_home_tea",
+          "smallwave_015_supper",
+          "smallwave_015_promise",
+          "smallwave_016_cloak",
+          "smallwave_017_salesman_attack",
+          "smallwave_017_merchant_killed",
+          "smallwave_018_father_dead_alone",
+          "smallwave_019_camp_strategy_alone",
+          "smallwave_020_stealth_alone",
+          "smallwave_022_ragon_appears",
+          "smallwave_023_duel_win",
+          "smallwave_024_ragon_fate",
+          "smallwave_026_joins_eve_only"
+        ],
+        "lastSaved": "2026-06-25T12:51:00.366Z",
+        "achievements": [
+          "patricides_achievement",
+          "alone_achievement",
+          "eve_joins_achievement"
+        ]
+      },
+      "created_at": "2026-06-14T12:17:51.233Z"
+    }
+  ]
+}

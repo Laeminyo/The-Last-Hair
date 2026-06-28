@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings | The Last Heir</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">The Last Heir</div>
+        <nav class="nav-links"> <a href="index.html">Home</a> <a href="play.html">Play</a> <a
+                href="achievements.html">Achievements</a> <a href="settings.html">Settings</a> </nav>
+        <div class="auth-buttons"> <a href="login.html" class="login-btn">Login</a> <a href="register.html"
+                class="register-btn">Register</a> </div>
+    </header>
+    <main class="settings-main">
+        <section class="settings-header">
+            <p class="small-title">Prepare Your Journey</p>
+            <h1>Settings</h1>
+            <p>Control your sound, account, and story progress.</p>
+        </section>
+        <section class="settings-container"> <!-- AUDIO SETTINGS -->
+            <div class="settings-card">
+                <h2>Audio</h2>
+                <div class="setting-row">
+                    <div>
+                        <h3>Music Volume</h3>
+                        <p>Control background music during the story.</p>
+                    </div>
+                    <div class="range-box"> <input type="range" min="0" max="100" value="60" id="musicVolume"> <span
+                            id="musicValue">60%</span> </div>
+                </div>
+                <div class="setting-row">
+                    <div>
+                        <h3>Sound Effects</h3>
+                        <p>Control clicks, card sounds, and effects.</p>
+                    </div>
+                    <div class="range-box"> <input type="range" min="0" max="100" value="70" id="effectsVolume"> <span
+                            id="effectsValue">70%</span> </div>
+                </div>
+                <div class="setting-buttons"> <button class="settings-btn mutebtn">Mute Music</button> <button
+                        class="settings-btn effectbtn">Mute Effects</button> </div>
+            </div> <!-- PROFILE SETTINGS -->
+            <div class="settings-card">
+                <h2>Profile</h2>
+                <form class="profile-form">
+                    <div class="form-group"> <label for="username">Username</label> <input type="text" id="username"
+                            placeholder="Change username"> </div>
+                    <div class="form-group"> <label for="email">Email</label> <input type="email" id="email"
+                            placeholder="Change email"> </div>
+                    <div class="form-group"> <label for="password">New Password</label> <input type="password"
+                            id="password" placeholder="New password"> </div> <button type="submit"
+                        class="auth-submit">Save Profile</button>
+                </form>
+            </div> <!-- DANGER ZONE -->
+            <div class="settings-card danger-card">
+                <h2>Danger Zone</h2>
+                <p> Reset your story progress and begin again from the shore of Bearhand. </p> <button
+                    class="danger-btn">Reset Progress</button>
+            </div>
+        </section>
+    </main>
+    <script>
+        const musicVolume = document.getElementById("musicVolume");
+        const musicValue = document.getElementById("musicValue");
+
+        const effectsVolume = document.getElementById("effectsVolume");
+        const effectsValue = document.getElementById("effectsValue");
+
+        const savedMusicVolume =
+            localStorage.getItem("musicVolume") ?? "60";
+
+        const savedEffectsVolume =
+            localStorage.getItem("effectsVolume") ?? "70";
+
+        musicVolume.value = savedMusicVolume;
+        musicValue.textContent = savedMusicVolume + "%";
+
+        effectsVolume.value = savedEffectsVolume;
+        effectsValue.textContent = savedEffectsVolume + "%";
+
+        musicVolume.addEventListener("input", () => {
+            musicValue.textContent = musicVolume.value + "%";
+            localStorage.setItem("musicVolume", musicVolume.value);
+        });
+
+        effectsVolume.addEventListener("input", () => {
+            effectsValue.textContent = effectsVolume.value + "%";
+            localStorage.setItem("effectsVolume", effectsVolume.value);
+
+        });
+        const musicMuteButton = document.querySelector(".mutebtn");
+
+        function updateMusicVisuals() {
+            musicValue.textContent = musicVolume.value + "%";
+
+            if (Number(musicVolume.value) === 0) {
+                musicMuteButton.textContent = "Unmute Music";
+            } else {
+                musicMuteButton.textContent = "Mute Music";
+            }
+        }
+
+        updateMusicVisuals();
+
+        musicMuteButton.addEventListener("click", () => {
+            if (Number(musicVolume.value) === 0) {
+                const previousVolume =
+                    localStorage.getItem("previousMusicVolume") ?? "60";
+
+                musicVolume.value = previousVolume;
+            } else {
+                localStorage.setItem(
+                    "previousMusicVolume",
+                    musicVolume.value
+                );
+
+                musicVolume.value = 0;
+            }
+
+            localStorage.setItem("musicVolume", musicVolume.value);
+            updateMusicVisuals();
+        });
+        musicVolume.addEventListener("input", () => {
+            localStorage.setItem("musicVolume", musicVolume.value);
+
+            if (Number(musicVolume.value) > 0) {
+                localStorage.setItem(
+                    "previousMusicVolume",
+                    musicVolume.value
+                );
+            }
+
+            updateMusicVisuals();
+            const effectsMuteButton = document.querySelector(".effectbtn");
+
+            function updateEffectsVisuals() {
+                effectsValue.textContent = effectsVolume.value + "%";
+
+                if (!effectsMuteButton) return;
+
+                effectsMuteButton.textContent =
+                    Number(effectsVolume.value) === 0
+                        ? "Unmute Effects"
+                        : "Mute Effects";
+            }
+
+            if (effectsMuteButton) {
+                effectsMuteButton.addEventListener("click", () => {
+                    if (Number(effectsVolume.value) === 0) {
+                        // Restore the volume used before muting
+                        const previousVolume =
+                            localStorage.getItem("previousEffectsVolume") ?? "70";
+
+                        effectsVolume.value = previousVolume;
+                    } else {
+                        // Remember the current volume before muting
+                        localStorage.setItem(
+                            "previousEffectsVolume",
+                            effectsVolume.value
+                        );
+
+                        effectsVolume.value = 0;
+                    }
+
+                    localStorage.setItem(
+                        "effectsVolume",
+                        effectsVolume.value
+                    );
+
+                    updateEffectsVisuals();
+                });
+            }
+        });
+        const effectsMuteButton = document.querySelector(".effectbtn");
+
+        function updateEffectsVisuals() {
+            effectsValue.textContent = effectsVolume.value + "%";
+
+            if (!effectsMuteButton) return;
+
+            effectsMuteButton.textContent =
+                Number(effectsVolume.value) === 0
+                    ? "Unmute Effects"
+                    : "Mute Effects";
+        }
+
+        if (effectsMuteButton) {
+            effectsMuteButton.addEventListener("click", () => {
+                if (Number(effectsVolume.value) === 0) {
+                    // Restore the volume used before muting
+                    const previousVolume =
+                        localStorage.getItem("previousEffectsVolume") ?? "70";
+
+                    effectsVolume.value = previousVolume;
+                } else {
+                    // Remember the current volume before muting
+                    localStorage.setItem(
+                        "previousEffectsVolume",
+                        effectsVolume.value
+                    );
+
+                    effectsVolume.value = 0;
+                }
+
+                localStorage.setItem(
+                    "effectsVolume",
+                    effectsVolume.value
+                );
+
+                updateEffectsVisuals();
+            });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Play | The Last Heir</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">The Last Heir</div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="play.html">Play</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+
+        <div class="auth-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </header>
+
+    <main class="play-main">
+        <!-- GLOBAL STATS TOP LEFT -->
+        <div class="top-stats global-stats">
+            <div class="stat-line">
+                <span class="stat-name">Gold</span>
+                <span class="gold-value">15</span>
+            </div>
+            <div class="stat-line">
+                <span class="stat-name">Loyalty</span>
+                <span class="state-level low" data-stat="loyalty">
+                    <span></span><span></span><span></span>
+                </span>
+            </div>
+
+            <div class="stat-line">
+                <span class="stat-name">Fear</span>
+                <span class="state-level medium" data-stat="fear">
+                    <span></span><span></span><span></span>
+                </span>
+            </div>
+
+            <div class="stat-line">
+                <span class="stat-name">Power</span>
+                <span class="state-level high" data-stat="power">
+                    <span></span><span></span><span></span>
+                </span>
+            </div>
+        </div>
+
+        <!-- COMPANION TRUST TOP RIGHT -->
+        <div class="top-stats companion-stats">
+            <div class="stat-line companion-line">
+                <span class="stat-name">Sam Trust</span>
+                <span class="sam-trust-value">2</span>
+            </div>
+            <div id="eveTrustBox" class="stat-line companion-line" hidden>
+                <span class="stat-name">Eve Trust</span>
+                <span class="eve-trust-value">0</span>
+            </div>
+        </div>
+        <!-- STORY AREA -->
+        <section class="choice-game-area">
+
+            <div class="story-panel">
+                <p class="chapter-label">Arc 1 — Bearhand</p>
+
+                <h1 class="story-title">Alone</h1>
+
+                <p class="story-text">
+                    You awaken on an unfamiliar shore.
+                    Hungry. Exhausted. Alone.
+                </p>
+            </div>
+
+            <div class="choice-cards">
+
+                <button class="choice-card left-choice">
+                    <div class="choice-image left-choice-image"></div>
+                    <div class="choice-body">
+                        <span class="choice-title">Wait for Help</span>
+                        <span class="choice-desc">
+                            Stay on the shore and trust that someone will find you.
+                        </span>
+                    </div>
+                </button>
+
+                <button class="choice-card right-choice">
+                    <div class="choice-image right-choice-image"></div>
+                    <div class="choice-body">
+                        <span class="choice-title">Search the Island</span>
+                        <span class="choice-desc">
+                            Leave the beach and step into the unknown.
+                        </span>
+                    </div>
+                </button>
+
+            </div>
+
+            <div class="play-footer">
+                <button class="small-game-btn" id="saveBtn">Save</button>
+                <button class="small-game-btn danger-small" id="restartwholeBtn">Restart</button>
+                <button class="small-game-btn danger-small" id="restartBtn" style="display: none;">Try Again</button>
+            </div>
+
+        </section>
+
+    </main>
+    <audio class="background-music" autoplay loop preload="auto">
+        <source src="/music/Main_Theme.mp3" type="audio/mpeg">
+    </audio>
+    <!-- GAME POPUPS -->
+    <div id="gamePopupContainer" class="game-popup-container" aria-live="polite"></div>
+
+    <template id="gamePopupTemplate">
+        <div class="game-popup">
+            <div class="popup-icon"></div>
+
+            <div class="popup-content">
+                <span class="popup-label"></span>
+                <h3 class="popup-title"></h3>
+                <p class="popup-description"></p>
+            </div>
+
+            <button type="button" class="popup-close" aria-label="Close notification">
+                ×
+            </button>
+
+            <div class="popup-timer"></div>
+        </div>
+    </template>
+    <script src="script.js"></script>
+</body>
+
+</html>

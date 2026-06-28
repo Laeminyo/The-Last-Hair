@@ -1,0 +1,1792 @@
+{
+  "cards": [
+    {
+      "id": "bearhand_001",
+      "title": "The Fall of Slongia",
+      "text": "1356. After the death of King Ramund III, war erupts for the throne of Slongia, the Kingdom of a Thousand Islands.",
+      "image": "images/backgrounds/Arc_1_castle.png",
+      "options": [
+        {
+          "title": "Next",
+          "description": "The war begins.",
+          "image": "images/cards/arc_1_battle.png",
+          "nextCard": "bearhand_002",
+          "effects": {},
+          "sound": "sounds/armies-march.ogg"
+        }
+      ]
+    },
+    {
+      "id": "bearhand_002",
+      "title": "The Fall of Slongia",
+      "text": "For two years, the rightful king fights his younger brother, Skullbreaker.",
+      "image": "images/backgrounds/Arc_1_castle.png",
+      "options": [
+        {
+          "title": "Next",
+          "description": "Skullbreaker wins.",
+          "image": "images/cards/arc_1_win.png",
+          "nextCard": "bearhand_003",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_003",
+      "title": "The Fall of Slongia",
+      "text": "The royal family is executed. Or so he believes. Sixteen-year-old Leonardo escapes the fall of Berningtown and washes ashore on Bearhand Island.",
+      "image": "images/backgrounds/Arc_1_castle.png",
+      "options": [
+        {
+          "title": "Alone",
+          "description": "A new life begins.",
+          "image": "images/cards/arc_1_shore.png",
+          "nextCard": "bearhand_004",
+          "effects": {},
+          "sound": "sounds/ocean_waves.ogg"
+        }
+      ]
+    },
+    {
+      "id": "bearhand_004",
+      "title": "Alone",
+      "text": "You awaken on an unfamiliar shore. Hungry. Exhausted. Alone.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Wait for help",
+          "description": "You stay on the shore and hope someone finds you.",
+          "image": "images/cards/arc_1_wait.png",
+          "nextCard": "bearhand_death_001",
+          "effects": {}
+        },
+        {
+          "title": "Search the island",
+          "description": "You head inland, looking for food and shelter.",
+          "image": "images/cards/arc_1_search.png",
+          "nextCard": "bearhand_005",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_death_001",
+      "type": "death",
+      "title": "Death",
+      "text": "Days pass. No one comes. Hunger and thirst take what the sea spared.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "retryCard": "bearhand_004",
+      "options": []
+    },
+    {
+      "id": "bearhand_005",
+      "title": "The Stranger",
+      "text": "A voice calls from the forest. \"Who goes there?\"",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Stay silent",
+          "description": "You hide your voice and wait.",
+          "image": "images/cards/arc_1_hide.png",
+          "nextCard": "bearhand_006_silent",
+          "effects": {
+            "statsDelta": {
+              "samTrust": -1
+            }
+          }
+        },
+        {
+          "title": "Answer",
+          "description": "You reveal yourself to the stranger.",
+          "image": "images/cards/arc_1_meet.png",
+          "nextCard": "bearhand_006_answer",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_006_silent",
+      "title": "The Stranger",
+      "text": "An arrow strikes the tree beside your head. The stranger steps closer, bow still raised.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Speak",
+          "description": "Silence will not save you now.",
+          "image": "images/cards/arc_1_lower.png",
+          "nextCard": "bearhand_007",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_006_answer",
+      "title": "The Stranger",
+      "text": "The stranger lowers his weapon slightly, though suspicion remains in his eyes.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Continue",
+          "description": "The stranger questions you.",
+          "image": "images/cards/arc_1_lower.png",
+          "nextCard": "bearhand_007",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_007",
+      "title": "The Truth",
+      "text": "\"Where are you from?\" the stranger asks.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Hide your past",
+          "description": "You keep Berningtown and your bloodline secret.",
+          "image": "images/cards/arc_1_hide_truth.png",
+          "nextCard": "bearhand_008_hide",
+          "effects": {
+            "statsDelta": {
+              "samTrust": -1
+            }
+          }
+        },
+        {
+          "title": "Tell the truth",
+          "description": "You speak of Berningtown, Skullbreaker, and the fall of your house.",
+          "image": "images/cards/arc_1_truth.png",
+          "nextCard": "bearhand_008_truth",
+          "effects": {
+            "statsDelta": {
+              "samTrust": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_008_hide",
+      "title": "The Truth",
+      "text": "\"Well, your choice. I'm Sam, son of the mayor. Watch your tongue.\" Sam brings you to Weddinburg.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Follow Sam",
+          "description": "You enter Weddinburg.",
+          "image": "images/weddinburg.jpg",
+          "nextCard": "bearhand_009",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_008_truth",
+      "title": "The Truth",
+      "text": "\"Damn the usurper,\" Sam says. \"Come with me. You look like hell.\" Sam brings you to Weddinburg.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Follow Sam",
+          "description": "You enter Weddinburg.",
+          "image": "images/cards/arc_1_weddinburg.png",
+          "nextCard": "bearhand_009",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_009",
+      "title": "A New Friend",
+      "text": "Sam shows you the town. At the harbor, your attention is drawn to a beautiful ship. \"Can I buy it?\" you ask. \"Not in this lifetime,\" Sam replies. That evening, he takes you to a tavern. A drunk begins insulting you.",
+      "image": "images/backgrounds/Arc_1_village.png",
+      "options": [
+        {
+          "title": "Ignore him",
+          "description": "You refuse to waste strength on a drunken fool.",
+          "image": "images/cards/arc_1_tavern_refuse.png",
+          "nextCard": "bearhand_010",
+          "effects": {
+            "statsDelta": {
+              "samTrust": -1
+            }
+          }
+        },
+        {
+          "title": "Fight back",
+          "description": "You answer the insult with your fists.",
+          "image": "images/cards/arc_1_tavern_fight.png",
+          "nextCard": "bearhand_010",
+          "effects": {
+            "statsDelta": {
+              "samTrust": 1
+            }
+          },
+          "sound": "sounds/punch.ogg"
+        }
+      ]
+    },
+    {
+      "id": "bearhand_010",
+      "title": "The Disappearance",
+      "text": "The next morning, soldiers arrive with terrible news. Any, Sam's childhood friend, has disappeared. The mayor refuses to send men after her. Sam decides to search for her himself.",
+      "image": "images/backgrounds/Arc_1_village.png",
+      "options": [
+        {
+          "title": "Help Sam",
+          "description": "You join the search.",
+          "image": "images/cards/arc_1_help.png",
+          "nextCard": "bearhand_011",
+          "effects": {
+            "statsDelta": {
+              "samTrust": 1
+            }
+          }
+        },
+        {
+          "title": "Refuse",
+          "description": "You tell Sam this is not your fight.",
+          "image": "images/cards/arc_1_leave_sam.png",
+          "nextCard": "bearhand_012_no_evidence",
+          "effects": {
+            "statsDelta": {
+              "samTrust": -2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_011",
+      "title": "The Bandit Camp",
+      "text": "The trail leads to a bandit camp hidden between the trees.",
+      "image": "images/backgrounds/Arc_1_shore.png",
+      "options": [
+        {
+          "title": "Attack",
+          "description": "You strike before the bandits can prepare.",
+          "image": "images/cards/arc_1_attack.png",
+          "nextCard": "bearhand_012_evidence",
+          "effects": {
+            "choices": {
+              "evidenceFound": true
+            },
+            "statsDelta": {
+              "samTrust": 1
+            }
+          },
+          "sound": "sounds/sword_draw.ogg"
+        },
+        {
+          "title": "Retreat",
+          "description": "You leave the camp untouched.",
+          "image": "images/cards/arc_1_coward.png",
+          "nextCard": "bearhand_012_no_evidence",
+          "effects": {
+            "choices": {
+              "evidenceFound": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_012_evidence",
+      "title": "Any's Fate",
+      "text": "The bandits are defeated. Among their belongings, you find a bloodstained letter from Sam to Any. You give it to Sam. Any is dead. Sam disappears for several days.",
+      "image": "images/backgrounds/Arc_1_village.png",
+      "options": [
+        {
+          "title": "Wait for Sam",
+          "description": "Grief leaves the town silent.",
+          "image": "images/cards/arc_1_night.png",
+          "nextCard": "bearhand_013",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_012_no_evidence",
+      "title": "Any's Fate",
+      "text": "Sam eventually finds captors' camp himself. Any is dead. He feels betrayed by you.",
+      "image": "images/backgrounds/Arc_1_village.png",
+      "options": [
+        {
+          "title": "Face the truth",
+          "description": "There is no hiding from what happened.",
+          "image": "images/cards/arc_1_grief.png",
+          "nextCard": "bearhand_013",
+          "effects": {
+            "statsDelta": {
+              "samTrust": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_013",
+      "title": "The Truth",
+      "text": "Sam discovers the truth. His father ordered Any's kidnapping. That night, he goes to confront him. Leonardo follows.",
+      "image": "images/backgrounds/Arc_1_mayor.png",
+      "options": [
+        {
+          "title": "Follow Sam",
+          "description": "The night will decide Bearhand's fate.",
+          "image": "images/cards/arc_1_fate.png",
+          "nextCard": "bearhand_014_check_judgment",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "bearhand_014_check_judgment",
+      "type": "condition",
+      "title": "Judgment",
+      "text": "Sam stands before his father. The mayor does not deny it. \"I did what had to be done.\" Sam draws his knife.",
+      "image": "images/backgrounds/Arc_1_mayor.png",
+      "branches": [
+        {
+          "stat": "samTrust",
+          "operator": ">=",
+          "value": 2,
+          "nextCard": "bearhand_015_mercy",
+          "popup": {
+            "title": "A merciful heart",
+            "description": "Sam chooses not to kill his father.",
+            "icon": "◇"
+          },
+          "achievement": {
+            "id": "mercy_achievement",
+            "title": "Sam the merciful",
+            "description": "Don't let Sam to kill the mayor.",
+            "icon": "★"
+          }
+        },
+        {
+          "stat": "samTrust",
+          "operator": "<",
+          "value": 2,
+          "nextCard": "bearhand_015_blood",
+          "popup": {
+            "title": "A merciless heart",
+            "description": "Sam chooses to kill his father.",
+            "icon": "◇"
+          },
+          "achievement": {
+            "id": "patricides_achievement",
+            "title": "Sam the patricides",
+            "description": "Let Sam kill the mayor.",
+            "icon": "★"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_015_mercy",
+      "title": "Judgment",
+      "text": "Sam stands before his father. The mayor does not deny it. \"I did what had to be done.\" Sam draws his knife.",
+      "image": "images/backgrounds/Arc_1_mayor.png",
+      "options": [
+        {
+          "title": "Leave the hall",
+          "description": "Sam's hand trembles. Then he lowers the knife. The mayor lives.",
+          "image": "images/cards/arc_1_mercy.png",
+          "nextCard": "bearhand_016_check_departure",
+          "effects": {
+            "choices": {
+              "mayorKilled": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_015_blood",
+      "title": "Judgment",
+      "text": "Sam stands before his father. The mayor does not deny it. \"I did what had to be done.\" Sam draws his knife.",
+      "image": "images/backgrounds/Arc_1_mayor.png",
+      "options": [
+        {
+          "title": "Leave the hall",
+          "description": "Sam strikes. His father falls, and the hall grows silent. The mayor is dead.",
+          "image": "images/cards/arc_1_blood.png",
+          "nextCard": "bearhand_016_check_departure",
+          "effects": {
+            "choices": {
+              "mayorKilled": true
+            }
+          },
+          "sound": "sounds/stabing.ogg"
+        }
+      ]
+    },
+    {
+      "id": "bearhand_016_check_departure",
+      "type": "condition",
+      "title": "Departure",
+      "text": "Days later, Leonardo prepares to leave Bearhand. The ship waits at the harbor.",
+      "image": "images/backgrounds/Arc_1_harbor.png",
+      "branches": [
+        {
+          "stat": "samTrust",
+          "operator": ">=",
+          "value": 2,
+          "nextCard": "bearhand_017_sam_joins",
+          "popup": {
+            "title": "A loyal friend",
+            "description": "Sam chooses to go with you.",
+            "icon": "◇"
+          },
+          "achievement": {
+            "id": "together_achievement",
+            "title": "Brothers in Exile",
+            "description": "Leave Bearhand together with Sam.",
+            "icon": "★"
+          }
+        },
+        {
+          "stat": "samTrust",
+          "operator": "<",
+          "value": 2,
+          "nextCard": "bearhand_017_alone",
+          "popup": {
+            "title": "Alone,again",
+            "description": "Sam chooses not to go with you.",
+            "icon": "◇"
+          },
+          "achievement": {
+            "id": "alone_achievement",
+            "title": "A lonly heir",
+            "description": "Leave Bearhand without Sam.",
+            "icon": "★"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_017_sam_joins",
+      "title": "Departure",
+      "text": "Sam arrives carrying supplies. \"Thought I'd let you sail alone?\" Sam joins your crew.",
+      "image": "images/backgrounds/Arc_1_harbor.png",
+      "options": [
+        {
+          "title": "Leave Bearhand",
+          "description": "Leonardo and Sam sail toward the next island.",
+          "image": "images/cards/arc_1_sail_together.png",
+          "nextCard": "smallwave_001_entry",
+          "effects": {
+            "choices": {
+              "samJoined": true
+            },
+            "arcCompleted": true,
+            "ending": "sam_joined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bearhand_017_alone",
+      "title": "Departure",
+      "text": "The harbor remains empty. Leonardo boards the ship alone and leaves Bearhand behind.",
+      "image": "images/backgrounds/Arc_1_harbor.png",
+      "options": [
+        {
+          "title": "Leave Bearhand",
+          "description": "The heir sails alone.",
+          "image": "images/cards/arc_1_sail_alone.png",
+          "nextCard": "smallwave_001_entry",
+          "effects": {
+            "choices": {
+              "samJoined": false
+            },
+            "arcCompleted": true,
+            "ending": "alone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arc_1_complete",
+      "title": "Arc Complete",
+      "text": "Bearhand is behind you. Slongia lies ahead.",
+      "image": "images/backgrounds/Arc_1_sail.png",
+      "options": []
+    },
+    {
+      "id": "smallwave_001_entry",
+      "type": "condition",
+      "title": "Five Days at Sea",
+      "text": "Five days have passed since Leonardo left Bearhand.",
+      "image": "images/backgrounds/Arc_2_sail.png",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_002_sam_question"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_003_arrival_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_002_sam_question",
+      "title": "A Question at Sea",
+      "text": "Five days into the voyage, Sam breaks the silence. \"You never told me where you learned to fight like that.\"",
+      "image": "images/backgrounds/Arc_2_sail.png",
+      "options": [
+        {
+          "title": "Tell the truth",
+          "description": "Reveal that you are Slongia’s youngest prince.",
+          "image": "images/cards/arc_2_confess.png",
+          "nextCard": "smallwave_003_arrival_sam_knows",
+          "effects": {
+            "choices": {
+              "samKnowsPrince": true
+            },
+            "statsDelta": {
+              "samTrust": 1
+            }
+          }
+        },
+        {
+          "title": "Hide the truth",
+          "description": "Claim that the streets taught you how to fight.",
+          "image": "images/cards/arc_2_lie.png",
+          "nextCard": "smallwave_003_arrival_sam_unaware",
+          "effects": {
+            "choices": {
+              "samKnowsPrince": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_003_arrival_sam_knows",
+      "title": "Smallwave",
+      "text": "\"A prince?\" Sam’s eyes widen. Then he grins. \"I wont tell this to anybody, Your Grace. You are my family now\" \"Sam, stop it.\" \"As you command, your grace\" Two weeks after leaving Bearhand, Smallwave appears on the horizon—an island of fish traders.",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Enter Smallwave",
+          "description": "Search the port for supplies.",
+          "image": "images/cards/arc_2_smallwave.png",
+          "nextCard": "smallwave_004_old_man_sam_knows",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_003_arrival_sam_unaware",
+      "title": "Smallwave",
+      "text": "\"The streets taught me,\" Leonardo lies. Sam studies him. \"You’re hiding something. I can feel it.\" Two weeks after leaving Bearhand, Smallwave appears on the horizon—an island of fish traders and old supporters of Leonardo’s father.",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Enter Smallwave",
+          "description": "Search the port for supplies.",
+          "image": "images/cards/arc_2_smallwave.png",
+          "nextCard": "smallwave_004_old_man_sam_unaware",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_003_arrival_alone",
+      "title": "Smallwave",
+      "text": "Two weeks after leaving Bearhand, Leonardo reaches Smallwave—an island of fish traders.",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Enter Smallwave",
+          "description": "Search the port for supplies.",
+          "image": "images/cards/arc_2_smallwave.png",
+          "nextCard": "smallwave_004_old_man_alone",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_004_old_man_sam_knows",
+      "title": "An Old Loyalist",
+      "text": "At the smallest docks, an old fisherman studies Leonardo’s face. \"I know you. I served your father for twenty years. You are the youngest prince. I thought you were dead.\"",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Admit it",
+          "description": "Ask the old man to keep your identity secret.",
+          "image": "images/cards/arc_2_admit.png",
+          "nextCard": "smallwave_005_clothes_sam_knows",
+          "effects": {
+            "choices": {
+              "identityAdmittedSmallwave": true
+            }
+          }
+        },
+        {
+          "title": "Deny it",
+          "description": "Insist that the old man has mistaken you for someone else.",
+          "image": "images/cards/arc_2_deny.png",
+          "nextCard": "smallwave_005_clothes_sam_knows",
+          "effects": {
+            "choices": {
+              "identityAdmittedSmallwave": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_004_old_man_sam_unaware",
+      "title": "An Old Loyalist",
+      "text": "At the smallest docks, an old fisherman studies Leonardo’s face. \"I served your father for twenty years. You are the youngest prince. I thought you were dead.\" Sam slowly turns toward Leonardo.",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Admit it",
+          "description": "Ask the old man to keep your identity secret.",
+          "image": "images/cards/arc_2_admit.png",
+          "nextCard": "smallwave_005_clothes_sam_revealed",
+          "effects": {
+            "choices": {
+              "identityAdmittedSmallwave": true,
+              "samKnowsPrince": true
+            }
+          }
+        },
+        {
+          "title": "Deny it",
+          "description": "Deny the truth, even though Sam has heard enough.",
+          "image": "images/cards/arc_2_deny.png",
+          "nextCard": "smallwave_005_clothes_sam_revealed",
+          "effects": {
+            "choices": {
+              "identityAdmittedSmallwave": false,
+              "samKnowsPrince": true
+            },
+            "statsDelta": {
+              "samTrust": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_004_old_man_alone",
+      "title": "An Old Loyalist",
+      "text": "At the smallest docks, an old fisherman studies Leonardo’s face. \"I know you. I served your father for twenty years. You are the youngest prince. I thought you were dead.\"",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Admit it",
+          "description": "Ask the old man to keep your identity secret.",
+          "image": "images/cards/arc_2_admit.png",
+          "nextCard": "smallwave_005_clothes_alone",
+          "effects": {
+            "choices": {
+              "identityAdmittedSmallwave": true
+            }
+          }
+        },
+        {
+          "title": "Deny it",
+          "description": "Insist that the old man has mistaken you for someone else.",
+          "image": "images/cards/arc_2_deny.png",
+          "nextCard": "smallwave_005_clothes_alone",
+          "effects": {
+            "choices": {
+              "identityAdmittedSmallwave": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_005_clothes_sam_knows",
+      "title": "Too Recognizable",
+      "text": "Leonardo hurries away. Sam follows. \"We need to change your clothes, or half the kingdom will know who you are by sunset.\"",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Find ordinary clothes",
+          "description": "Go deeper into town and search for a clothing shop.",
+          "image": "images/cards/arc_2_change_clothes.png",
+          "nextCard": "smallwave_006_clothing_shop_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_005_clothes_sam_revealed",
+      "title": "The Secret Is Out",
+      "text": "\"A prince?\" Sam says. \"I knew you were hiding something. We’ll talk later. First, we change your clothes before someone else recognizes you.\"",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Find ordinary clothes",
+          "description": "Go deeper into town and search for a clothing shop.",
+          "image": "images/cards/arc_2_change_clothes.png",
+          "nextCard": "smallwave_006_clothing_shop_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_005_clothes_alone",
+      "title": "Too Recognizable",
+      "text": "Leonardo hurries away. If one old loyalist recognized him, others may as well. He needs clothes that will draw less attention.",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Find ordinary clothes",
+          "description": "Go deeper into town and search for a clothing shop.",
+          "image": "images/cards/arc_2_change_clothes.png",
+          "nextCard": "smallwave_006_clothing_shop_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_006_clothing_shop_check",
+      "type": "condition",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_006_clothing_shop_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_006_clothing_shop_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_006_clothing_shop_sam",
+      "title": "The Girl at the Shop",
+      "text": "At a small shop near the edge of town, a young woman greets Leonardo. \"Something ordinary and unremarkable,\" he asks. \"Hiding, are we?\" she says, handing him a plain set of clothes.",
+      "image": "images/backgrounds/Arc_2_store.png",
+      "options": [
+        {
+          "title": "Try them on",
+          "description": "Change into clothes that will hide a prince.",
+          "image": "images/cards/arc_2_clotes_try_sam.png",
+          "nextCard": "smallwave_007_sword_missing",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_006_clothing_shop_alone",
+      "title": "The Girl at the Shop",
+      "text": "At a small shop near the edge of town, a young woman greets Leonardo. \"Something ordinary and unremarkable,\" he asks. \"Hiding, are we?\" she says, handing him a plain set of clothes.",
+      "image": "images/backgrounds/Arc_2_store.png",
+      "options": [
+        {
+          "title": "Try them on",
+          "description": "Change into clothes that will hide a prince.",
+          "image": "images/cards/arc_2_try_clothes.png",
+          "nextCard": "smallwave_007_sword_missing",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_007_sword_missing",
+      "title": "The Missing Sword",
+      "text": "When Leonardo gathers his belongings, his sword is gone. Outside, the girl from the shop is already running through the street with it across her back.",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Call the guards",
+          "description": "Ask the local guards to find the thief.",
+          "image": "images/cards/arc_2_guards.png",
+          "nextCard": "smallwave_008_guards_fail",
+          "effects": {}
+        },
+        {
+          "title": "Chase her",
+          "description": "Run after the thief before she disappears.",
+          "image": "images/cards/arc_2_chase.png",
+          "nextCard": "smallwave_008_chase",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_008_guards_fail",
+      "title": "Useless Guards",
+      "text": "The guards search for only a few minutes before returning empty-handed. Leonardo follows the trail himself and finds the thief beside a weathered house, drinking ale with his sword at her side.",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Confront her",
+          "description": "Recover the sword yourself.",
+          "image": "images/cards/arc_2_confront_eve.png",
+          "nextCard": "smallwave_009_catch_eve",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_008_chase",
+      "title": "The Chase",
+      "text": "The thief is fast. After a long chase through Smallwave’s crowded streets, Leonardo finally catches her beside a weathered house.",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Demand the sword",
+          "description": "Take back what belongs to you.",
+          "image": "images/cards/arc_2_confront_eve.png",
+          "nextCard": "smallwave_009_catch_eve",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_009_catch_eve",
+      "title": "The Thief",
+      "text": "\"Let go of me, you little snake!\" the thief shouts. Leonardo asks for his sword. \"Take your useless blade,\" she says. \"No trader would give me a silver coin for it.\"",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Take the sword",
+          "description": "Walk away before the thief causes more trouble.",
+          "image": "images/cards/arc_2_take_sword.png",
+          "nextCard": "smallwave_010_ragon_threat",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_010_ragon_threat",
+      "title": "Ragon's Hand",
+      "text": "Shouting erupts nearby. Men in black coats threaten an old man outside the house. \"Pay what you owe, or Ragon will become angry.\" The thief runs toward them.",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Follow her",
+          "description": "Find out what is happening.",
+          "image": "images/cards/arc_2_follow_eve.png",
+          "nextCard": "smallwave_011_house_confrontation",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_011_house_confrontation",
+      "title": "A Debt Unpaid",
+      "text": "Eve confronts the collectors, but her father orders her to stop. They leave laughing. Leonardo notices the old man’s badly injured leg. Eve admits that they owe Ragon’s Hand three hundred silver coins.",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Leave",
+          "description": "Their debt is not your responsibility.",
+          "image": "images/cards/arc_2_leave_eve.png",
+          "nextCard": "smallwave_012_left_eve",
+          "effects": {
+            "statsDelta": {
+              "eveTrust": -1
+            }
+          }
+        },
+        {
+          "title": "Hear her story",
+          "description": "Ask how her family fell into Ragon’s hands.",
+          "image": "images/cards/arc_2_hear_story.png",
+          "nextCard": "smallwave_012_eves_story",
+          "effects": {
+            "eveTrust": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_012_left_eve",
+      "title": "Not Your Fight",
+      "text": "Leonardo leaves. Several days later, guilt brings him back. The door hangs broken, Eve’s father lies dead, and Eve kneels beside his body.",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Face Eve",
+          "description": "You arrived too late to prevent the tragedy.",
+          "image": "images/cards/arc_2_father_dead.png",
+          "nextCard": "smallwave_018_father_dead_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_012_eves_story",
+      "title": "Eve's Story",
+      "text": "Eve’s father once traded across the islands and supported Leonardo’s father during the war. Skullbreaker seized everything after his victory. A storm destroyed the man’s last boat and broke his leg. Unable to work, he borrowed from Ragon’s Hand. Eve now steals and smuggles to keep them alive.",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Help them",
+          "description": "Offer your golden necklace to pay the debt.",
+          "image": "images/cards/arc_2_help_eve.png",
+          "nextCard": "smallwave_013_offer_necklace",
+          "effects": {
+            "statsDelta": {
+              "loyalty": 1,
+              "eveTrust": 1
+            }
+          }
+        },
+        {
+          "title": "Refuse",
+          "description": "Their misfortune is not your responsibility.",
+          "image": "images/cards/arc_2_refuse_eve.png",
+          "nextCard": "smallwave_012_refused_eve",
+          "effects": {
+            "statsDelta": {
+              "loyalty": -1,
+              "eveTrust": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_012_refused_eve",
+      "title": "Not Your Fight",
+      "text": "\"Then I’ll do it myself,\" Eve says. Leonardo leaves. Days later, he returns to find the house destroyed, Eve’s father dead, and Eve crying beside him.",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Face Eve",
+          "description": "The debt collectors returned before she could stop them.",
+          "image": "images/cards/arc_2_father_dead.png",
+          "nextCard": "smallwave_018_father_dead_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_013_offer_necklace",
+      "title": "A Prince's Gift",
+      "text": "Leonardo offers his golden necklace. Eve narrows her eyes. \"Is this a trick? People promise help, then lie.\" Leonardo insists that she needs it more than he does.",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Visit the pawnshop",
+          "description": "Sell the necklace and clear the debt.",
+          "image": "images/cards/arc_2_pawnshop.png",
+          "nextCard": "smallwave_014_pawnshop",
+          "effects": {
+            "eveTrust": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_014_pawnshop",
+      "title": "The Golden Necklace",
+      "text": "The pawnbroker examines the necklace. \"Pure gold. Three hundred and fifty silver coins.\" Eve needs three hundred to clear the debt.",
+      "image": "images/backgrounds/Arc_2_town.png",
+      "options": [
+        {
+          "title": "Accept",
+          "description": "Take the offer and keep the remaining fifty coins.",
+          "image": "images/cards/arc_2_accept_price.png",
+          "nextCard": "smallwave_015_home_tea",
+          "effects": {
+            "statsDelta": {
+              "gold": 50
+            }
+          }
+        },
+        {
+          "title": "Bargain",
+          "description": "Demand a fairer price for the necklace.",
+          "image": "images/cards/arc_2_bargain.png",
+          "nextCard": "smallwave_015_home_tea",
+          "effects": {
+            "statsDelta": {
+              "gold": 150
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_015_home_tea",
+      "title": "An Old Oath",
+      "text": "Eve brings Leonardo home. Her father refuses the money. \"We must pay for our own failures.\" Leonardo reveals that he is King Euron’s youngest son. \"You stood with my family. Let me repay that loyalty.\"",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Reveal your name",
+          "description": "Explain why helping him is your duty.",
+          "image": "images/cards/arc_2_tea.png",
+          "nextCard": "smallwave_015_supper",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_015_supper",
+      "title": "A Poor Supper",
+      "text": "\"The prince? I would kneel, but my knees have betrayed me.\" Eve’s father finally accepts the money. He serves hard bread and tea in wooden cups. \"We have little, Your Grace, but my home is your home.\"",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Listen to his stories",
+          "description": "The old loyalist has much to say about Ragon.",
+          "image": "images/cards/arc_2_tea.png",
+          "nextCard": "smallwave_015_promise",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_015_promise",
+      "title": "Your Time Will Come",
+      "text": "Eve’s father warns that Ragon owns half the town and frightens even the guards. \"Damn Skullbreaker! Your grace, if you ever raise an army, I will stand beside you.\" Leonardo says he never will. The old man smiles. \"Your time will come, little prince. I only hope I live to see it.\"",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Stay the night",
+          "description": "Rest before buying supplies in the morning.",
+          "image": "images/cards/arc_2_tea.png",
+          "nextCard": "smallwave_016_cloak",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_016_cloak",
+      "title": "A Loyal Merchant",
+      "text": "At the market, a merchant quietly draws out a cloak with fine golden embroidery. \"Its you, the prince! Come your grace, take this gift.This is no ordinary cloak. You’ll see. Take it, Your Grace, and may it serve you well.\"",
+      "image": "images/backgrounds/Arc_2_market.png",
+      "options": [
+        {
+          "title": "Accept the cloak",
+          "description": "Wear the mysterious gift proudly.",
+          "image": "images/cards/arc_2_cloak.png",
+          "nextCard": "smallwave_017_salesman_attack",
+          "effects": {
+            "choices": {
+              "receivedBlueCloak": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_017_salesman_attack",
+      "title": "Blood in the Market",
+      "text": "On his way back, Leonardo hears desperate begging. Three men from Ragon’s Hand surround the merchant who gave him the cloak and raise their swords.",
+      "image": "images/backgrounds/Arc_2_market.png",
+      "options": [
+        {
+          "title": "Step in",
+          "description": "Draw your sword and defend the merchant.",
+          "image": "images/cards/arc_2_step_in.png",
+          "nextCard": "smallwave_017_step_in_check",
+          "effects": {}
+        },
+        {
+          "title": "Walk away",
+          "description": "Avoid another fight and return to Eve.",
+          "image": "images/cards/arc_2_ignore.png",
+          "nextCard": "smallwave_018_father_dead_check",
+          "effects": {
+            "statsDelta": {
+              "loyalty": -1
+            },
+            "choices": {
+              "merchantSaved": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_017_step_in_check",
+      "type": "condition",
+      "title": "Blood in the Market",
+      "text": "Leonardo draws his sword and attacks Ragon’s men.",
+      "image": "images/backgrounds/Arc_2_market.png",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_017_merchant_saved"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_017_merchant_killed"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_017_merchant_saved",
+      "title": "A Life Repaid",
+      "text": "Sam’s bolt kills the man preparing to strike the merchant while Leonardo cuts down the other attackers. Together, they pull the grateful man to his feet.",
+      "image": "images/backgrounds/Arc_2_market.png",
+      "options": [
+        {
+          "title": "Return to Eve",
+          "description": "You defended a loyal man, but trouble is not over.",
+          "image": "images/cards/arc_2_merchant_saved.png",
+          "nextCard": "smallwave_018_father_dead_check",
+          "effects": {
+            "statsDelta": {
+              "loyalty": 1
+            },
+            "choices": {
+              "merchantSaved": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_017_merchant_killed",
+      "title": "Too Slow",
+      "text": "Leonardo kills two attackers, but the last drives a sword into the merchant’s chest before Leonardo can reach him.",
+      "image": "images/backgrounds/Arc_2_market.png",
+      "options": [
+        {
+          "title": "Return to Eve",
+          "description": "The merchant dies despite your attempt to save him.",
+          "image": "images/cards/arc_2_merchant_dead.png",
+          "nextCard": "smallwave_018_father_dead_check",
+          "effects": {
+            "choices": {
+              "merchantSaved": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_018_father_dead_check",
+      "type": "condition",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_018_father_dead_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_018_father_dead_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_018_father_dead_sam",
+      "title": "A Heavy Loss",
+      "text": "Eve kneels beside her father. The old man was beaten to death by Ragon's man. Sam looks at Leonardo. \"We need to help her.\"",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Help Eve",
+          "description": "Prepare to avenge Eve's father.",
+          "image": "images/cards/arc_2_help_eve_sam.png",
+          "nextCard": "smallwave_019_camp_strategy_check",
+          "effects": {
+            "statsDelta": {
+              "eveTrust": 1
+            }
+          }
+        },
+        {
+          "title": "Refuse",
+          "description": "Leave Eve to face Ragon alone.",
+          "image": "images/cards/arc_2_refuse_revenge.png",
+          "nextCard": "smallwave_018_refusal_check",
+          "effects": {
+            "statsDelta": {
+              "eveTrust": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_018_father_dead_alone",
+      "title": "A Heavy Loss",
+      "text": "Eve kneels beside her father. The old man was beaten to death by Ragon's man. Eve looks at Leonardos sword. \"please help me\"",
+      "image": "images/backgrounds/Arc_2_house.png",
+      "options": [
+        {
+          "title": "Help Eve",
+          "description": "Prepare to avenge Eve's father.",
+          "image": "images/cards/arc_2_accept_revenge.png",
+          "nextCard": "smallwave_019_camp_strategy_check",
+          "effects": {
+            "statsDelta": {
+              "eveTrust": 1
+            }
+          }
+        },
+        {
+          "title": "Refuse",
+          "description": "Leave Eve to face Ragon alone.",
+          "image": "images/cards/arc_2_refuse_revenge.png",
+          "nextCard": "smallwave_018_refusal_check",
+          "effects": {
+            "statsDelta": {
+              "eveTrust": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_018_refusal_check",
+      "type": "condition",
+      "title": "Not Your Fight",
+      "text": "Eve takes her knife and goes after Ragon alone.",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_018_refusal_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_018_refusal_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_018_refusal_sam",
+      "title": "Abandoned",
+      "text": "Days later, sailors whisper that Ragon kept Eve captive, tortured her, and finally had her murdered. Sam looks at Leonardo with disgust. \"Damn it, Leo. You left her to die.\"",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Leave Smallwave",
+          "description": "Sail away with the consequences of your choice.",
+          "image": "images/cards/arc_2_leave_after_refusal.png",
+          "nextCard": "arc_2_complete",
+          "effects": {
+            "statsDelta": {
+              "samTrust": -1,
+              "loyalty": -1
+            },
+            "choices": {
+              "eveJoined": false,
+              "eveDied": true
+            },
+            "arcCompleted": true,
+            "ending": "eve_dead"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_018_refusal_alone",
+      "title": "Abandoned",
+      "text": "Days later, sailors whisper that Ragon kept Eve captive, tortured her, and finally had her murdered. Leonardo leaves Smallwave knowing that he abandoned her.",
+      "image": "images/backgrounds/Arc_2_port.png",
+      "options": [
+        {
+          "title": "Leave Smallwave",
+          "description": "Sail away with the consequences of your choice.",
+          "image": "images/cards/arc_2_leave_after_refusal.png",
+          "nextCard": "arc_2_complete",
+          "effects": {
+            "statsDelta": {
+              "loyalty": -1
+            },
+            "choices": {
+              "eveJoined": false,
+              "eveDied": true
+            },
+            "arcCompleted": true,
+            "ending": "eve_dead"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_019_camp_strategy_check",
+      "type": "condition",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_019_camp_strategy_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_019_camp_strategy_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_019_camp_strategy_sam",
+      "title": "Ragon's Camp",
+      "text": "Leonardo Sam and Eve find Ragon’s camp crowded with armed men. They decide what to do next.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Use stealth",
+          "description": "Wait for night and remove the guards quietly.",
+          "image": "images/cards/arc_2_stealth_trio.png",
+          "nextCard": "smallwave_020_stealth_check",
+          "effects": {}
+        },
+        {
+          "title": "Attack now",
+          "description": "Strike before the camp can prepare.",
+          "image": "images/cards/arc_2_attack_trio.png",
+          "nextCard": "smallwave_021_attack_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_019_camp_strategy_alone",
+      "title": "Ragon's Camp",
+      "text": "Leonardo and Eve find Ragon’s camp crowded with armed men. They decide what to do next.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Use stealth",
+          "description": "Wait for night and remove the guards quietly.",
+          "image": "images/cards/arc_2_stealth.png",
+          "nextCard": "smallwave_020_stealth_check",
+          "effects": {}
+        },
+        {
+          "title": "Attack now",
+          "description": "Strike before the camp can prepare.",
+          "image": "images/cards/arc_2_attack.png",
+          "nextCard": "smallwave_021_attack_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_020_stealth_check",
+      "type": "condition",
+      "title": "The Silent Attack",
+      "text": "Night falls over Ragon’s camp.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_020_stealth_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_020_stealth_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_020_stealth_sam",
+      "title": "Shadows and Bolts",
+      "text": "Leonardo and Eve quietly remove the distant guards while Sam hunts isolated men with his crossbow. One of the guards notices Leo and nearly raises the alarm, Sam’s bolt lands between the guard’s eyes.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Enter the main camp",
+          "description": "The path to Ragon is open.",
+          "image": "images/cards/arc_2_win_trio.png",
+          "nextCard": "smallwave_022_ragon_appears",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_020_stealth_alone",
+      "title": "The Alarm",
+      "text": "Leonardo and Eve remove several guards, but one of them notices Leo and the alarm is raised. Surrounded, Leonardo draws the attackers toward himself while Eve guards his back and kills a man who nearly stabs him.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Fight through them",
+          "description": "Together, you survive the failed stealth attack.",
+          "image": "images/cards/arc_2_camp_cleared.png",
+          "nextCard": "smallwave_022_ragon_appears",
+          "effects": {
+            "statsDelta": {
+              "eveTrust": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_021_attack_check",
+      "type": "condition",
+      "title": "The Open Attack",
+      "text": "Leonardo orders an immediate assault on the camp.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_021_attack_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_death_001"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_021_attack_sam",
+      "title": "Three Against Many",
+      "text": "Leonardo meets the charging men head-on. Sam kills the archers before joining the melee, while Eve cuts down anyone who falls behind. After seven men fall, the survivors panic and flee.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Face Ragon",
+          "description": "The camp is cleared, but its master remains.",
+          "image": "images/cards/arc_2_win_trio.png",
+          "nextCard": "smallwave_022_ragon_appears",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_death_001",
+      "type": "death",
+      "title": "Death",
+      "text": "Leonardo and Eve charge the camp alone. An arrow strikes Eve in the chest. When Leonardo runs to her, one of Ragon’s men grabs him from behind and cuts his throat.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "retryCard": "smallwave_019_camp_strategy_check",
+      "options": []
+    },
+    {
+      "id": "smallwave_022_ragon_appears",
+      "title": "Ragon",
+      "text": "The camp falls silent. Ragon steps from his tent carrying a massive war hammer. He points it at Leonardo and demands single combat.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Accept the duel",
+          "description": "Face Ragon alone.",
+          "image": "images/cards/arc_2_duel.png",
+          "nextCard": "smallwave_023_duel_win",
+          "effects": {}
+        },
+        {
+          "title": "Refuse",
+          "description": "Ragon deserves no honorable duel.",
+          "image": "images/cards/arc_2_refuse_duel.png",
+          "nextCard": "smallwave_023_refuse_check",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_023_duel_win",
+      "title": "The Giant Falls",
+      "text": "Ragon’s attacks shake the ground, but Leonardo survives the first barrage. As the giant tires, Leonardo slips past one final swing and cuts off his hand. Ragon collapses, still alive.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Decide his fate",
+          "description": "Ragon begs for mercy and promises everything he owns.",
+          "image": "images/cards/arc_2_ragon_fallen.png",
+          "nextCard": "smallwave_024_ragon_fate",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_023_refuse_check",
+      "type": "condition",
+      "title": "No Honor for Ragon",
+      "text": "Leonardo refuses the duel. Ragon roars and raises his hammer.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_023_refuse_sam"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_023_refuse_eve"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_023_refuse_sam",
+      "title": "A Crossbow's Answer",
+      "text": "At Leonardo’s command, Sam fires a bolt into Ragon’s chest. The giant falls to his knees, wounded but still breathing.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Decide his fate",
+          "description": "Ragon begs for mercy and promises everything he owns.",
+          "image": "images/cards/arc_2_ragon_fallen.png",
+          "nextCard": "smallwave_024_ragon_fate",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_023_refuse_eve",
+      "title": "A Knife in the Back",
+      "text": "Ragon charges, but Eve drives her knife into his back. The giant crashes to the ground, wounded but still breathing.",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Decide his fate",
+          "description": "Ragon begs for mercy and promises everything he owns.",
+          "image": "images/cards/arc_2_ragon_fallen.png",
+          "nextCard": "smallwave_024_ragon_fate",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "smallwave_024_ragon_fate",
+      "title": "Mercy or Justice",
+      "text": "Ragon offers seven hundred gold coins for his life. Eve tightens her grip on the knife. \"Kill him. He does not deserve mercy.\"",
+      "image": "images/backgrounds/Arc_2_camp.png",
+      "options": [
+        {
+          "title": "Show mercy",
+          "description": "Spare Ragon and accept his gold.",
+          "image": "images/cards/arc_2_mercy.png",
+          "nextCard": "smallwave_025_departure_check",
+          "effects": {
+            "statsDelta": {
+              "gold": 700,
+              "eveTrust": -1,
+              "loyalty": -1
+            },
+            "choices": {
+              "ragonKilled": false
+            }
+          }
+        },
+        {
+          "title": "Kill Ragon",
+          "description": "Avenge Eve’s father.",
+          "image": "images/cards/arc_2_kill_ragon.png",
+          "nextCard": "smallwave_025_departure_check",
+          "effects": {
+            "statsDelta": {
+              "gold": 200,
+              "eveTrust": 1,
+              "fear": 1,
+              "loyalty": 1
+            },
+            "choices": {
+              "ragonKilled": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_025_departure_check",
+      "type": "condition",
+      "title": "Leaving Smallwave",
+      "text": "After Eve’s father is buried and the ship is supplied, Leonardo prepares to leave Smallwave.",
+      "image": "images/backgrounds/Arc_2_departure.png",
+      "branches": [
+        {
+          "stat": "eveTrust",
+          "operator": ">=",
+          "value": 2,
+          "nextCard": "smallwave_026_eve_joins_check",
+          "popup": {
+            "title": "A new family",
+            "description": "Eve chooses to join Leonardo's crew.",
+            "icon": "◇"
+          },
+          "achievement": {
+            "id": "eve_joins_achievement",
+            "title": "Thief in the Crew",
+            "description": "Leave Smallwave together with Eve.",
+            "icon": "★"
+          }
+        },
+        {
+          "stat": "eveTrust",
+          "operator": "<",
+          "value": 2,
+          "nextCard": "smallwave_026_eve_stays_check",
+          "popup": {
+            "title": "No trust between thieves",
+            "description": "Eve chooses to remain on Smallwave.",
+            "icon": "◇"
+          },
+          "achievement": {
+            "id": "eve_stays_achievement",
+            "title": "An Empty Place",
+            "description": "Leave Smallwave without Eve.",
+            "icon": "★"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_026_eve_joins_check",
+      "type": "condition",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_026_joins_all_together"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_026_joins_eve_only"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_026_eve_stays_check",
+      "type": "condition",
+      "branches": [
+        {
+          "choice": "samJoined",
+          "operator": "==",
+          "value": true,
+          "nextCard": "smallwave_026_stays_sam_only"
+        },
+        {
+          "choice": "samJoined",
+          "operator": "!=",
+          "value": true,
+          "nextCard": "smallwave_026_stays_alone"
+        }
+      ]
+    },
+    {
+      "id": "smallwave_026_joins_all_together",
+      "title": "A New Crewmate",
+      "text": "Eve boards the ship beside Leonardo and Sam. She has lost her father, but chooses not to lose the people who stood beside her.",
+      "image": "images/backgrounds/Arc_2_departure.png",
+      "options": [
+        {
+          "title": "Leave Smallwave",
+          "description": "Leonardo sails toward the next island with Eve and Sam.",
+          "image": "images/cards/arc_2_sail_trio.png",
+          "nextCard": "arc_2_complete",
+          "effects": {
+            "choices": {
+              "eveJoined": true,
+              "eveDied": false
+            },
+            "arcCompleted": true,
+            "ending": "eve_joined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_026_joins_eve_only",
+      "title": "A New Crewmate",
+      "text": "Eve boards the ship beside Leonardo. She has lost her father, but chooses not to lose the people who stood beside her.",
+      "image": "images/backgrounds/Arc_2_departure.png",
+      "options": [
+        {
+          "title": "Leave Smallwave",
+          "description": "Leonardo sails toward the next island with Eve in his crew.",
+          "image": "images/cards/arc_2_sail_with_eve.png",
+          "nextCard": "arc_2_complete",
+          "effects": {
+            "choices": {
+              "eveJoined": true,
+              "eveDied": false
+            },
+            "arcCompleted": true,
+            "ending": "eve_joined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_026_stays_sam_only",
+      "title": "Separate Roads",
+      "text": "Leonardo and Sam prepare to leave. Whatever they achieved together was not enough for Eve to trust them with her future.",
+      "image": "images/backgrounds/Arc_2_departure.png",
+      "options": [
+        {
+          "title": "Leave Smallwave",
+          "description": "The ship leaves without Eve, but Sam remains at your side.",
+          "image": "images/cards/arc_2_sail_sam.png",
+          "nextCard": "arc_2_complete",
+          "effects": {
+            "choices": {
+              "eveJoined": false,
+              "eveDied": false
+            },
+            "arcCompleted": true,
+            "ending": "eve_stays"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smallwave_026_stays_alone",
+      "title": "Separate Roads",
+      "text": "Leonardo prepares to leave. Whatever they achieved together was not enough for Eve to trust him with her future.",
+      "image": "images/backgrounds/Arc_2_departure.png",
+      "options": [
+        {
+          "title": "Leave Smallwave",
+          "description": "The ship leaves without Eve. The heir sails alone.",
+          "image": "images/cards/arc_2_sail_alone.png",
+          "nextCard": "arc_2_complete",
+          "effects": {
+            "choices": {
+              "eveJoined": false,
+              "eveDied": false
+            },
+            "arcCompleted": true,
+            "ending": "eve_stays"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arc_2_complete",
+      "title": "Arc Complete",
+      "text": "Smallwave is behind you. The struggle for Slongia continues.",
+      "image": "images/backgrounds/Arc_2_sail.png",
+      "options": []
+    }
+  ]
+}
